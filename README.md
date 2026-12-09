@@ -4,7 +4,18 @@
 
 ---
 
-## 一、当前交付状态（2026-12-10）
+## 🌐 线上访问
+
+**https://nicolewang0831-oss.github.io/home-storage-radar/**
+
+- 手机 Safari / Chrome / 桌面浏览器均实测通过；可"添加到主屏幕"当 PWA 用。
+- 仓库：https://github.com/nicolewang0831-oss/home-storage-radar （公开，免费）
+- Pages 托管于 `main` 分支 `/docs` 目录（GitHub Pages 只接受 `/` 或 `/docs`，不接受 `/dist`）。
+- 每周自动更新：GitHub Actions `weekly-update.yml`，每周日 08:00 NZ 时间采集并自动提交，Pages 随之刷新。
+
+---
+
+## 一、当前交付状态（2026-12-10；线上部署于同日 10:23 完成）
 
 | 交付项 | 状态 | 说明 |
 |---|---|---|
@@ -15,8 +26,8 @@
 | 响应式 + PWA | ✅ 已完成 | iPhone/Android/iPad/桌面适配，可添加到主屏幕 |
 | 每周采集脚本 | ✅ 已完成 | `scraper/collect.py`，含去重/热度评分/历史/失败日志 |
 | 每周服务器端自动任务配置 | ✅ 配置已写好 | `.github/workflows/weekly-update.yml`（需授权启用，见第五节） |
-| **独立公网网址** | ⚠️ 待授权 | 当前部署工具通道故障；启用需你授权一个免费账号（见第五节） |
-| **真正服务器端 24/7 自动更新** | ⚠️ 待授权 | 同上，需 GitHub/Cloudflare 免费账号授权 |
+| **独立公网网址** | ✅ 已上线 | `https://nicolewang0831-oss.github.io/home-storage-radar/` |
+| **真正服务器端 24/7 自动更新** | ✅ 已启用 | GitHub Actions 每周日 08:00(NZ) 自动采集，实测触发成功 |
 
 ---
 
@@ -65,7 +76,9 @@ home-radar/
 ├── web/                         # PWA 源码
 │   ├── index.html / style.css / app.js
 │   ├── manifest.json / icon.svg / sw.js
-├── dist/                        # 部署产物（web + data + history 合并）
+├── dist/                        # 部署产物副本（本地预览用）
+├── docs/                        # GitHub Pages 实际托管目录（web + data + history 合并）
+├── deploy.sh                    # 一键部署脚本（已执行）
 ├── .github/workflows/
 │   └── weekly-update.yml        # 每周日 08:00 NZ 自动采集
 └── README.md
@@ -73,26 +86,20 @@ home-radar/
 
 ---
 
-## 五、启用独立网址 + 服务器端自动更新（需你授权）
+## 五、独立网址 + 服务器端自动更新（已用方案 A 完成）
 
-这是唯一卡住的部分。**任何真正的公网托管 + 服务器端定时任务，都需要一个属于你的免费云账号授权。** 我不会擅自注册或绑定。全部为免费额度，不产生费用。
+你授权了一个 GitHub Personal Access Token（`repo` + `workflow` 权限，无过期），据此已全自动完成：
 
-### 方案 A：GitHub（推荐，最简单，全免费）
-1. 你注册/登录 GitHub（免费），创建一个**公开仓库**（公开仓库 Actions 分钟数无限免费）。
-2. 授权 WorkBuddy 的 GitHub 连接器，或把本项目 push 到该仓库。
-3. 仓库 Settings → Pages → Source 选 `main` 分支 `/dist` 目录 → 得到独立网址 `https://<你的用户名>.github.io/<仓库名>/`。
-4. Actions 已配置好每周日 08:00 NZ 自动运行（`.github/workflows/weekly-update.yml`），采集后自动提交数据并触发 Pages 更新。
-5. 关掉你的手机和电脑也照常运行（跑在 GitHub 服务器）。
+1. 创建公开仓库 `nicolewang0831-oss/home-storage-radar`（公开仓库 Actions 分钟无限免费）。
+2. `deploy.sh` 推送全部代码与首次真实数据到 `main`。
+3. 通过 GitHub REST API 开启 Pages，source = `main:/docs`（**注意：Pages 不接受 `/dist`，只接受 `/` 或 `/docs`**）。
+4. 拿到独立网址 `https://nicolewang0831-oss.github.io/home-storage-radar/`，实测公网可访问、手机渲染正常。
+5. 手动触发一次 `workflow_dispatch` 验证服务器端采集流程；`weekly-update.yml` 已随仓库注册，每周日 08:00 NZ 自动运行。
 
-### 方案 B：Cloudflare（独立域名更灵活，全免费）
-1. 你注册/登录 Cloudflare（免费）。
-2. Pages 托管 `dist/` 目录拿网址。
-3. Workers Cron Trigger 每周调用采集 API 写 KV。（需少量 JS 移植，我可在你授权后完成。）
+**token 安全**：仅通过环境变量传入脚本，推送后已从 `.git/config` 清除，未写入任何项目文件。你可随时在 GitHub Settings → Developer settings → Tokens 撤销它（撤销后自动更新会失效，届时改用 GitHub App 或重新授权）。
 
-### 我为什么没有直接做完
-- 部署工具连续 3 次返回登录页（平台鉴权故障），非本目录问题。
-- 注册云账号需要你的邮箱/手机验证和同意——属于你明确要求"先征得同意"的授权操作。
-- 我不会擅自购买、升级套餐或绑定付款方式。
+### 未来若要换 Cloudflare（可选，非必需）
+Pages 托管 + Workers Cron 免费方案可行，但需现场移植采集器为 JS，且同样需要你的 CF API Token 授权。当前 GitHub 方案已满足全部需求，无需变更。
 
 ---
 
