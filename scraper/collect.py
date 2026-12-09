@@ -216,11 +216,18 @@ def compute_heat_score(p):
 
 
 def build_ranking(products, market, run_ts):
+    cur_week = datetime.now(NZ_TZ).strftime("%G-W%V")
     prev = None
     path = os.path.join(DATA_DIR, f"latest_{market}.json")
     if os.path.exists(path):
-        try: prev = json.load(open(path, encoding="utf-8"))
-        except Exception: prev = None
+        try:
+            candidate = json.load(open(path, encoding="utf-8"))
+            # 只有上一份快照属于不同周，才当作"上周"基准；
+            # 同一周内重复采集（手动触发/重试）视为同一期刷新，不虚增 streak / 排名变化。
+            if candidate.get("week") != cur_week:
+                prev = candidate
+        except Exception:
+            prev = None
     prev_map = {it["product_id"]: it for it in (prev.get("products", []) if prev else [])}
 
     # 用 ASIN 去重（比标题 hash 更准）
