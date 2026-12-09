@@ -31,13 +31,15 @@ jobs:
       - name: Run collector
         run: python scraper/collect.py --market ALL
 
-      - name: Rebuild dist
+      - name: Rebuild dist and docs (GitHub Pages serves /docs)
         run: |
-          rm -rf dist
-          mkdir -p dist
-          cp -r web/* dist/
-          cp -r data dist/
-          cp -r history dist/
+          for d in dist docs; do
+            rm -rf "$d"
+            mkdir -p "$d"
+            cp -r web/* "$d/"
+            cp -r data "$d/"
+            cp -r history "$d/"
+          done
 
       - name: Commit updated data
         run: |

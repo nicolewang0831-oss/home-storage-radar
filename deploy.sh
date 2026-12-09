@@ -39,10 +39,10 @@ git branch -M main
 echo "==> 4/5 推送到 main"
 git push -q -u --force origin main
 
-echo "==> 5/5 开启 GitHub Pages（source = main:/dist）"
+echo "==> 5/5 开启 GitHub Pages（source = main:/docs）"
 curl -s -o /tmp/hr_pages.json -w "    Pages HTTP: %{http_code}\n" -X POST \
   -H "Authorization: Bearer $TOKEN" -H "Accept: application/vnd.github+json" \
-  -d '{"source":{"branch":"main","path":"/dist"}}' \
+  -d '{"source":{"branch":"main","path":"/docs"}}' \
   "$API/repos/$USER/$REPO/pages" || echo "    (Pages 可能已开启，忽略)"
 
 echo ""
