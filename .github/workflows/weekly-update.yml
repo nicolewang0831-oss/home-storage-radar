@@ -48,6 +48,8 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "chore: weekly data update $(date -u +%Y-%m-%d)"
+            # 容忍并发提交（如手动改文档）：先变基到最新 main 再推送
+            git pull --rebase origin main
             git push
           else
             echo "No changes to commit"
