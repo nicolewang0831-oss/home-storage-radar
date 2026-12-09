@@ -1,0 +1,13 @@
+{
+  "name": "Home & Storage Best Seller Radar",
+  "short_name": "Home Radar",
+  "description": "每周家居收纳爆品排行榜 — 新西兰 & 美国",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#1a1a2e",
+  "lang": "zh-CN",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

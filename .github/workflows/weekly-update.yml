@@ -1,0 +1,60 @@
+name: Weekly Best Seller Update
+
+# 每周日 08:00 新西兰时间自动采集
+# NZST = UTC+12 -> 周六 20:00 UTC；NZDT(夏令时) = UTC+13 -> 周六 19:00 UTC
+# GitHub Actions cron 使用 UTC，这里设置两个时间覆盖夏令时切换，脚本内去重。
+on:
+  schedule:
+    - cron: '0 19 * * 6'   # 夏令时 NZDT 周日 08:00
+    - cron: '0 20 * * 6'   # 标准时 NZST 周日 08:00
+  workflow_dispatch:         # 允许手动触发测试
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install dependencies
+        run: pip install -r scraper/requirements.txt
+
+      - name: Run collector
+        run: python scraper/collect.py --market ALL
+
+      - name: Rebuild dist
+        run: |
+          rm -rf dist
+          mkdir -p dist
+          cp -r web/* dist/
+          cp -r data dist/
+          cp -r history dist/
+
+      - name: Commit updated data
+        run: |
+          git config user.name "Home Radar Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: weekly data update $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No changes to commit"
+          fi
+
+      - name: Save run log
+        if: always()
+        run: |
+          echo "## Weekly run $(date -u +%Y-%m-%dT%H:%M:%SZ)" >> RUN_LOG.md
+          cat data/latest_US.json | python -c "import sys,json; d=json.load(sys.stdin); print('US products:', d['count'], 'errors:', len(d['log']['errors']))" >> RUN_LOG.md
+          cat data/latest_NZ.json | python -c "import sys,json; d=json.load(sys.stdin); print('NZ products:', d['count'], 'errors:', len(d['log']['errors']))" >> RUN_LOG.md
+          echo "" >> RUN_LOG.md
