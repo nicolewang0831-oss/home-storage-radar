@@ -36,9 +36,10 @@ jobs:
           for d in dist docs; do
             rm -rf "$d"
             mkdir -p "$d"
-            cp -r web/* "$d/"
+            cp -r web/. "$d/"
             cp -r data "$d/"
             cp -r history "$d/"
+            touch "$d/.nojekyll"
           done
 
       - name: Commit updated data
