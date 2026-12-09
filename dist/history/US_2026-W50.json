@@ -1,6 +1,6 @@
 {
   "market": "US",
-  "generated_at": "2026-12-10T09:07:50.056006+12:00",
+  "generated_at": "2026-12-10T09:25:59.713605+12:00",
   "week": "2026-W50",
   "count": 20,
   "products": [
@@ -28,14 +28,14 @@
       "product_id": "B0HLG4L7ZS",
       "heat_score": 89.0,
       "rank": 1,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 1,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 59.99,
       "hist_high": 59.99,
       "hist_low": 59.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0D5CKB5CT",
@@ -61,14 +61,14 @@
       "product_id": "B0D5CKB5CT",
       "heat_score": 88.0,
       "rank": 2,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 2,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 54.99,
       "hist_high": 54.99,
       "hist_low": 54.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0GPS742LV",
@@ -94,14 +94,14 @@
       "product_id": "B0GPS742LV",
       "heat_score": 87.4,
       "rank": 3,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 3,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 44.09,
       "hist_high": 44.09,
       "hist_low": 44.09,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0BC8Y1W77",
@@ -127,14 +127,14 @@
       "product_id": "B0BC8Y1W77",
       "heat_score": 85.0,
       "rank": 4,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 4,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 30.99,
       "hist_high": 30.99,
       "hist_low": 30.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0F21GY3VC",
@@ -160,14 +160,14 @@
       "product_id": "B0F21GY3VC",
       "heat_score": 81.2,
       "rank": 5,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 5,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 31.99,
       "hist_high": 31.99,
       "hist_low": 31.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0BC8VSWC7",
@@ -193,14 +193,14 @@
       "product_id": "B0BC8VSWC7",
       "heat_score": 80.8,
       "rank": 6,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 6,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 29.44,
       "hist_high": 29.44,
       "hist_low": 29.44,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B01LWP8AL2",
@@ -226,14 +226,14 @@
       "product_id": "B01LWP8AL2",
       "heat_score": 78.0,
       "rank": 7,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 7,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 29.39,
       "hist_high": 29.39,
       "hist_low": 29.39,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0DYMVRN8N",
@@ -259,14 +259,14 @@
       "product_id": "B0DYMVRN8N",
       "heat_score": 77.8,
       "rank": 8,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 8,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 35.99,
       "hist_high": 35.99,
       "hist_low": 35.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B09F6JW2BD",
@@ -292,14 +292,14 @@
       "product_id": "B09F6JW2BD",
       "heat_score": 76.0,
       "rank": 9,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 9,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 19.99,
       "hist_high": 19.99,
       "hist_low": 19.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0CPPVH7KF",
@@ -325,14 +325,14 @@
       "product_id": "B0CPPVH7KF",
       "heat_score": 74.8,
       "rank": 10,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 10,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 9.99,
       "hist_high": 9.99,
       "hist_low": 9.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0BZNPDHR9",
@@ -358,14 +358,14 @@
       "product_id": "B0BZNPDHR9",
       "heat_score": 74.2,
       "rank": 11,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 11,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 30.98,
       "hist_high": 30.98,
       "hist_low": 30.98,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B08HHKJLK8",
@@ -391,14 +391,14 @@
       "product_id": "B08HHKJLK8",
       "heat_score": 73.0,
       "rank": 12,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 12,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 29.98,
       "hist_high": 29.98,
       "hist_low": 29.98,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0CNGTZ3B5",
@@ -424,14 +424,14 @@
       "product_id": "B0CNGTZ3B5",
       "heat_score": 70.6,
       "rank": 13,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 13,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 9.97,
       "hist_high": 9.97,
       "hist_low": 9.97,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0F6FT397Y",
@@ -457,14 +457,14 @@
       "product_id": "B0F6FT397Y",
       "heat_score": 69.8,
       "rank": 14,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 14,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 29.99,
       "hist_high": 29.99,
       "hist_low": 29.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B09DX34YB6",
@@ -490,14 +490,14 @@
       "product_id": "B09DX34YB6",
       "heat_score": 69.5,
       "rank": 15,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 15,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 43.99,
       "hist_high": 43.99,
       "hist_low": 43.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B07QL7GGNF",
@@ -523,14 +523,14 @@
       "product_id": "B07QL7GGNF",
       "heat_score": 68.4,
       "rank": 16,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 16,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 24.99,
       "hist_high": 24.99,
       "hist_low": 24.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0BWMLC9BJ",
@@ -556,14 +556,14 @@
       "product_id": "B0BWMLC9BJ",
       "heat_score": 68.4,
       "rank": 17,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 17,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 26.99,
       "hist_high": 26.99,
       "hist_low": 26.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0CYZW6NZJ",
@@ -589,14 +589,14 @@
       "product_id": "B0CYZW6NZJ",
       "heat_score": 68.2,
       "rank": 18,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 18,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 69.99,
       "hist_high": 69.99,
       "hist_low": 69.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B07SYPLVTG",
@@ -622,14 +622,14 @@
       "product_id": "B07SYPLVTG",
       "heat_score": 68.2,
       "rank": 19,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 19,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 14.98,
       "hist_high": 14.98,
       "hist_low": 14.98,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     },
     {
       "asin": "B0CZNM9QRN",
@@ -655,19 +655,19 @@
       "product_id": "B0CZNM9QRN",
       "heat_score": 68.1,
       "rank": 20,
-      "prev_rank": null,
-      "rank_change": null,
-      "is_new": true,
-      "streak_weeks": 1,
+      "prev_rank": 20,
+      "rank_change": 0,
+      "is_new": false,
+      "streak_weeks": 2,
       "first_seen_price": 19.99,
       "hist_high": 19.99,
       "hist_low": 19.99,
-      "collected_at": "2026-12-10T09:07:50.056006+12:00"
+      "collected_at": "2026-12-10T09:25:59.713605+12:00"
     }
   ],
   "log": {
     "market": "US",
-    "run_at": "2026-12-10T09:07:50.056006+12:00",
+    "run_at": "2026-12-10T09:25:59.713605+12:00",
     "sources": [
       {
         "category": "Storage Bins & Totes",
