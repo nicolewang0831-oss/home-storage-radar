@@ -1,7 +1,8 @@
 /* Service Worker — 缓存应用外壳，支持离线打开已加载页面 */
-const CACHE = 'home-radar-v1';
+const CACHE = 'home-radar-v2';
 const SHELL = [
-  './', './index.html', './style.css', './app.js', './manifest.json', './icon.svg',
+  './', './index.html', './style.css', './app.js', './manifest.json',
+  './icon.svg', './icon-192.png', './icon-512.png', './apple-touch-icon.png',
   './data/latest_US.json', './data/latest_NZ.json', './history/index.json'
 ];
 self.addEventListener('install', e => {
