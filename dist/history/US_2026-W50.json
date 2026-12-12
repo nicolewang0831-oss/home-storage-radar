@@ -1,6 +1,6 @@
 {
   "market": "US",
-  "generated_at": "2026-12-13T08:17:06.040926+12:00",
+  "generated_at": "2026-12-13T08:59:36.867031+12:00",
   "week": "2026-W50",
   "count": 20,
   "products": [
@@ -35,7 +35,7 @@
       "first_seen_price": 17.99,
       "hist_high": 17.99,
       "hist_low": 17.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0D5CKB5CT",
@@ -68,7 +68,7 @@
       "first_seen_price": 54.99,
       "hist_high": 54.99,
       "hist_low": 54.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0BZCTXKPZ",
@@ -101,7 +101,7 @@
       "first_seen_price": 34.99,
       "hist_high": 34.99,
       "hist_low": 34.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0F21GY3VC",
@@ -134,7 +134,7 @@
       "first_seen_price": 31.99,
       "hist_high": 31.99,
       "hist_low": 31.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B003TV3NL0",
@@ -167,7 +167,7 @@
       "first_seen_price": 42.79,
       "hist_high": 42.79,
       "hist_low": 42.79,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0DYMVRN8N",
@@ -200,7 +200,7 @@
       "first_seen_price": 35.99,
       "hist_high": 35.99,
       "hist_low": 35.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B09ZKYQMVD",
@@ -233,7 +233,7 @@
       "first_seen_price": 25.99,
       "hist_high": 25.99,
       "hist_low": 25.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B09F6JW2BD",
@@ -266,7 +266,7 @@
       "first_seen_price": 19.99,
       "hist_high": 19.99,
       "hist_low": 19.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B07RY937N4",
@@ -299,7 +299,7 @@
       "first_seen_price": 39.99,
       "hist_high": 39.99,
       "hist_low": 39.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0BZNPDHR9",
@@ -332,7 +332,7 @@
       "first_seen_price": 35.99,
       "hist_high": 35.99,
       "hist_low": 35.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0CJ56M8D4",
@@ -365,7 +365,7 @@
       "first_seen_price": 17.99,
       "hist_high": 17.99,
       "hist_low": 17.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0DPKBLDBD",
@@ -398,7 +398,7 @@
       "first_seen_price": 36.09,
       "hist_high": 36.09,
       "hist_low": 36.09,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B003P2UOCO",
@@ -431,7 +431,7 @@
       "first_seen_price": 44.79,
       "hist_high": 44.79,
       "hist_low": 44.79,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0B1M6ML2J",
@@ -464,7 +464,7 @@
       "first_seen_price": 17.99,
       "hist_high": 17.99,
       "hist_low": 17.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0194R5BSA",
@@ -497,7 +497,7 @@
       "first_seen_price": 145.99,
       "hist_high": 145.99,
       "hist_low": 145.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B09W2X5Y8F",
@@ -530,7 +530,7 @@
       "first_seen_price": 45.89,
       "hist_high": 45.89,
       "hist_low": 45.89,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B07TPRTV6P",
@@ -563,7 +563,7 @@
       "first_seen_price": 7.99,
       "hist_high": 7.99,
       "hist_low": 7.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0CPPVH7KF",
@@ -596,7 +596,7 @@
       "first_seen_price": 9.99,
       "hist_high": 9.99,
       "hist_low": 9.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B003P0XRH0",
@@ -629,7 +629,7 @@
       "first_seen_price": 38.78,
       "hist_high": 38.78,
       "hist_low": 38.78,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     },
     {
       "asin": "B0CYZW6NZJ",
@@ -662,12 +662,12 @@
       "first_seen_price": 62.99,
       "hist_high": 62.99,
       "hist_low": 62.99,
-      "collected_at": "2026-12-13T08:17:06.040926+12:00"
+      "collected_at": "2026-12-13T08:59:36.867031+12:00"
     }
   ],
   "log": {
     "market": "US",
-    "run_at": "2026-12-13T08:17:06.040926+12:00",
+    "run_at": "2026-12-13T08:59:36.867031+12:00",
     "sources": [
       {
         "category": "Storage Bins & Totes",
