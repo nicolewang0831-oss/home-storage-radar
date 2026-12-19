@@ -1,0 +1,101 @@
+{
+  "market": "US",
+  "generated_at": "2026-12-20T07:28:28.589648+12:00",
+  "week": "2026-W51",
+  "count": 0,
+  "products": [],
+  "log": {
+    "market": "US",
+    "run_at": "2026-12-20T07:28:28.589648+12:00",
+    "sources": [
+      {
+        "category": "Storage Bins & Totes",
+        "keyword": "storage bins with lids organizer",
+        "url": "https://www.amazon.com/s?k=storage%20bins%20with%20lids%20organizer&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_200_LEN_2408"
+      },
+      {
+        "category": "Closet Organization",
+        "keyword": "closet organizer storage shelves",
+        "url": "https://www.amazon.com/s?k=closet%20organizer%20storage%20shelves&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_200_LEN_2225"
+      },
+      {
+        "category": "Drawer Organizers",
+        "keyword": "drawer organizer storage boxes",
+        "url": "https://www.amazon.com/s?k=drawer%20organizer%20storage%20boxes&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_200_LEN_2225"
+      },
+      {
+        "category": "Shoe Storage",
+        "keyword": "shoe rack organizer storage",
+        "url": "https://www.amazon.com/s?k=shoe%20rack%20organizer%20storage&i=home-garden",
+        "status": "ok",
+        "count": 0
+      },
+      {
+        "category": "Kitchen Storage",
+        "keyword": "kitchen storage organizer containers",
+        "url": "https://www.amazon.com/s?k=kitchen%20storage%20organizer%20containers&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_200_LEN_2225"
+      },
+      {
+        "category": "Bathroom Storage",
+        "keyword": "bathroom storage organizer shelf",
+        "url": "https://www.amazon.com/s?k=bathroom%20storage%20organizer%20shelf&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_200_LEN_2393"
+      },
+      {
+        "category": "Shelving & Racks",
+        "keyword": "storage shelves unit rack",
+        "url": "https://www.amazon.com/s?k=storage%20shelves%20unit%20rack&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_200_LEN_2225"
+      },
+      {
+        "category": "Small Space Furniture",
+        "keyword": "small space furniture multifunctional storage",
+        "url": "https://www.amazon.com/s?k=small%20space%20furniture%20multifunctional%20storage&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_200_LEN_2225"
+      },
+      {
+        "category": "Under Bed Storage",
+        "keyword": "under bed storage organizer",
+        "url": "https://www.amazon.com/s?k=under%20bed%20storage%20organizer&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_200_LEN_2377"
+      },
+      {
+        "category": "Garage & Outdoor Storage",
+        "keyword": "garage storage organization rack",
+        "url": "https://www.amazon.com/s?k=garage%20storage%20organization%20rack&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_200_LEN_2225"
+      },
+      {
+        "category": "Temu",
+        "status": "fail",
+        "count": 0,
+        "error": "BLOCKED"
+      }
+    ],
+    "errors": [
+      "Storage Bins & Totes: HTTP_200_LEN_2408",
+      "Closet Organization: HTTP_200_LEN_2225",
+      "Drawer Organizers: HTTP_200_LEN_2225",
+      "Kitchen Storage: HTTP_200_LEN_2225",
+      "Bathroom Storage: HTTP_200_LEN_2393",
+      "Shelving & Racks: HTTP_200_LEN_2225",
+      "Small Space Furniture: HTTP_200_LEN_2225",
+      "Under Bed Storage: HTTP_200_LEN_2377",
+      "Garage & Outdoor Storage: HTTP_200_LEN_2225",
+      "Temu US: 无法采集(BLOCKED)——反爬验证码拦截，未使用替代/旧数据"
+    ]
+  }
+}
