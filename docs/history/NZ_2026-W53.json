@@ -1,0 +1,86 @@
+{
+  "market": "NZ",
+  "generated_at": "2027-01-03T07:33:27.991149+12:00",
+  "week": "2026-W53",
+  "count": 0,
+  "products": [],
+  "log": {
+    "market": "NZ",
+    "run_at": "2027-01-03T07:33:27.991149+12:00",
+    "sources": [
+      {
+        "category": "Storage Bins & Totes",
+        "keyword": "storage boxes organizer",
+        "url": "https://www.amazon.com.au/s?k=storage%20boxes%20organizer&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_401_LEN_431"
+      },
+      {
+        "category": "Closet Organization",
+        "keyword": "closet organizer storage",
+        "url": "https://www.amazon.com.au/s?k=closet%20organizer%20storage&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_401_LEN_431"
+      },
+      {
+        "category": "Drawer Organizers",
+        "keyword": "drawer organizer storage",
+        "url": "https://www.amazon.com.au/s?k=drawer%20organizer%20storage&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_401_LEN_431"
+      },
+      {
+        "category": "Shoe Storage",
+        "keyword": "shoe rack storage organizer",
+        "url": "https://www.amazon.com.au/s?k=shoe%20rack%20storage%20organizer&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_401_LEN_431"
+      },
+      {
+        "category": "Kitchen Storage",
+        "keyword": "kitchen storage containers organizer",
+        "url": "https://www.amazon.com.au/s?k=kitchen%20storage%20containers%20organizer&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_401_LEN_431"
+      },
+      {
+        "category": "Bathroom Storage",
+        "keyword": "bathroom storage organizer",
+        "url": "https://www.amazon.com.au/s?k=bathroom%20storage%20organizer&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_401_LEN_431"
+      },
+      {
+        "category": "Shelving & Racks",
+        "keyword": "storage shelf rack organizer",
+        "url": "https://www.amazon.com.au/s?k=storage%20shelf%20rack%20organizer&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_401_LEN_431"
+      },
+      {
+        "category": "Space Saving",
+        "keyword": "space saving storage organizer",
+        "url": "https://www.amazon.com.au/s?k=space%20saving%20storage%20organizer&i=home-garden",
+        "status": "fail",
+        "error": "HTTP_401_LEN_431"
+      },
+      {
+        "category": "Temu",
+        "status": "fail",
+        "count": 0,
+        "error": "HTTP_401_LEN_431"
+      }
+    ],
+    "errors": [
+      "Storage Bins & Totes: HTTP_401_LEN_431",
+      "Closet Organization: HTTP_401_LEN_431",
+      "Drawer Organizers: HTTP_401_LEN_431",
+      "Shoe Storage: HTTP_401_LEN_431",
+      "Kitchen Storage: HTTP_401_LEN_431",
+      "Bathroom Storage: HTTP_401_LEN_431",
+      "Shelving & Racks: HTTP_401_LEN_431",
+      "Space Saving: HTTP_401_LEN_431",
+      "Temu NZ: 无法采集(HTTP_401_LEN_431)——反爬验证码拦截，未使用替代/旧数据"
+    ]
+  }
+}

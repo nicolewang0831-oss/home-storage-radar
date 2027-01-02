@@ -2,11 +2,13 @@
   "US": [
     "history/US_2026-W50.json",
     "history/US_2026-W51.json",
-    "history/US_2026-W52.json"
+    "history/US_2026-W52.json",
+    "history/US_2026-W53.json"
   ],
   "NZ": [
     "history/NZ_2026-W50.json",
     "history/NZ_2026-W51.json",
-    "history/NZ_2026-W52.json"
+    "history/NZ_2026-W52.json",
+    "history/NZ_2026-W53.json"
   ]
 }
